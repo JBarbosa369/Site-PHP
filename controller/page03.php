@@ -1,8 +1,8 @@
 
 <?php
 $Titulo = "Pagina de comidas "; 
-$src = "https://www.gastronomia.com.br/wp-content/uploads/2023/12/comida-com-l-lasanha-lagosta-linguica-e-muito-mais.jpg";
-$texto = "Ir para gatos";
-$link = "page01.php";
+$src = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7JO3rx9Ac3mMb1NKrjahZNWGCv7uFi-i7fA&s";
+$texto = "Ir para carros";
+$link = "page04.php";
 include "../include/page.php";
 ?> 
